@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  legal-ai:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./legal_vault_db:/app/legal_vault_db
+      - ./streamlit_vector_db:/app/streamlit_vector_db
+    restart: always

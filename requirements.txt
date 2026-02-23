@@ -1,0 +1,8 @@
+streamlit
+pandas
+chromadb
+pypdf
+xlsxwriter
+onnxruntime
+pymupdf
+fpdf2
